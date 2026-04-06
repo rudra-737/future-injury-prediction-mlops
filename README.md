@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gym Injury Risk Prediction System
 
 ## Problem Statement
@@ -33,3 +34,6 @@ Output: HIGH RISK - reduce weight, rest 2 days, do warmup
 - Wearable device integration
 - Real-time prediction
 - Deep learning model
+=======
+# gym-injury-mlops
+>>>>>>> 2267ba33185dd0aa1c722fbc338af1e848c747e8
